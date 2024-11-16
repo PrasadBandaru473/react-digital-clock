@@ -15,7 +15,7 @@ function App() {
   }
 
   function addZeros(time) {
-    if (time < 9) {
+    if (time <= 9) {
       return "0" + time;
     }
     return time;
