@@ -1,0 +1,54 @@
+@font-face {
+  font-family: 'DSEG14Modern';
+  src: url('./assets/fonts-DSEG_v046/DSEG7-Modern/DSEG7Modern-Bold.ttf') format('truetype');
+  font-weight: bold;
+  font-style: italic;
+}
+
+/* Example usage */
+body {
+  font-family: 'DSEG14Modern', sans-serif;
+}
+#root {
+  padding-top: 4rem;
+  max-width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.black-box {
+  background-color: black;
+  color: red;
+  position: relative;
+  padding: 2rem;
+}
+
+.black-box:before {
+  content: "00:00:00";
+  color: red;
+  font-size: 5rem;
+  position: absolute;
+  top:33%;
+  left: 6.5%;
+  opacity: 0.2;
+}
+
+.clock {
+  /* position: absolute; */
+  font-size: 5rem;
+  top: -20%;
+  left: 10%;
+}
+
+@media screen and (max-width:475px) {
+  .clock {
+    font-size: 3rem;
+  }
+
+  .black-box:before {
+    font-size: 3rem;
+    top: 35%;
+    left: 10%;
+  }
+}
