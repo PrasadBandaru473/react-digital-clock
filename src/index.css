@@ -1,13 +1,14 @@
 @font-face {
-  font-family: 'DSEG14Modern';
-  src: url('./assets/fonts-DSEG_v046/DSEG7-Modern/DSEG7Modern-Bold.ttf') format('truetype');
+  font-family: "DSEG14Modern";
+  src: url("./assets/fonts-DSEG_v046/DSEG7-Modern/DSEG7Modern-Bold.ttf")
+    format("truetype");
   font-weight: bold;
   font-style: italic;
 }
 
 /* Example usage */
 body {
-  font-family: 'DSEG14Modern', sans-serif;
+  font-family: "DSEG14Modern", sans-serif;
 }
 #root {
   padding-top: 4rem;
@@ -25,11 +26,11 @@ body {
 }
 
 .black-box:before {
-  content: "00:00:00";
+  content: "88:88:88";
   color: red;
   font-size: 5rem;
   position: absolute;
-  top:33%;
+  top: 33%;
   left: 6.5%;
   opacity: 0.2;
 }
@@ -41,7 +42,7 @@ body {
   left: 10%;
 }
 
-@media screen and (max-width:475px) {
+@media screen and (max-width: 475px) {
   .clock {
     font-size: 3rem;
   }
