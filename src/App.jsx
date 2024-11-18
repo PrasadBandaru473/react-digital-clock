@@ -4,8 +4,9 @@ function App() {
   let [timer, setTimer] = useState(new Date());
 
   useEffect(() => {
-    setInterval(() => setTimer(new Date()), 1000);
-  });
+    let intervalId = setInterval(() => setTimer(new Date()), 1000);
+    return () => clearInterval(intervalId);
+  },[]);
 
   function formatTimer() {
     let hours = timer.getHours() % 12 || 12;
